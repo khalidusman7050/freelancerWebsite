@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KU — Freelance & E‑Commerce</title>
+  <meta name="description" content="KU — Freelance services and simple e-commerce demo" />
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:Arial,sans-serif;color:#111}
+    a{text-decoration:none;color:inherit}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .logo{font-weight:700;font-size:1.4rem;letter-spacing:1px}
+    .logo .mark{display:inline-block;width:40px;height:40px;border-radius:8px;background:#111;color:#fff;align-items:center;justify-content:center;display:flex;font-weight:800}
+    nav ul{display:flex;gap:16px;list-style:none}
+    nav a{padding:8px 12px;border-radius:8px}
+    nav a:hover{background:#f0f0f0}
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:center;padding:24px 0}
+    .hero h1{font-size:2rem;margin-bottom:12px}
+    .hero p{line-height:1.5;color:#444}
+    .cta{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:8px;background:#111;color:#fff}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:24px 0}
+    .card{padding:16px;border:1px solid #e6e6e6;border-radius:12px}
+    .card h3{margin-bottom:8px}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+    .thumb{height:120px;border-radius:8px;background:linear-gradient(135deg,#f6f6f6,#fff);display:flex;align-items:center;justify-content:center;color:#999}
+    .store{padding:16px;border:1px dashed #e0e0e0;border-radius:12px}
+    .products{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+    .product{border:1px solid #eaeaea;padding:12px;border-radius:10px;background:#fff}
+    .product h4{font-size:1rem;margin:8px 0}
+    .price{font-weight:700}
+    .btn{display:inline-block;padding:8px 10px;border-radius:8px;background:#111;color:#fff;text-align:center;cursor:pointer}
+    .btn.secondary{background:#fff;color:#111;border:1px solid #ddd}
+    .cart-floating{position:fixed;right:18px;bottom:18px;background:#111;color:#fff;padding:12px;border-radius:999px;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,0.12)}
+    .modal{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:none;align-items:center;justify-content:center;padding:20px}
+    .modal .panel{background:#fff;border-radius:12px;padding:20px;max-width:700px;width:100%}
+    footer{border-top:1px solid #eee;margin-top:36px;padding:18px 0;color:#666;display:flex;justify-content:space-between;align-items:center}
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}nav ul{display:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <span class="mark">KU</span>
+        <span style="margin-left:10px">KU — Freelance</span>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#store">E‑Commerce</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div>
+          <h1>Hi, I'm Khalid — Front‑End & WordPress Developer</h1>
+          <p>I build responsive, performance‑focused websites, landing pages, and online stores to help freelancers, startups and small businesses reach customers online.</p>
+          <a class="cta" href="#contact">Hire Me — Contact</a>
+
+          <div style="margin-top:20px">
+            <h3>Quick info</h3>
+            <ul style="margin-top:8px;color:#444">
+              <li>Email: <a href="mailto:khalidusman7050@gmail.com">khalidusman7050@gmail.com</a></li>
+              <li>Logo: <strong>KU</strong></li>
+              <li>Copyright: &copy; KU</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside style="padding:20px;border-radius:12px;background:linear-gradient(180deg,#fafafa,#fff);border:1px solid #eee">
+          <h3>Featured Service</h3>
+          <p>Full WordPress site with Elementor, theme setup, responsiveness and SEO basics.</p>
+          <div style="margin-top:12px">
+            <strong>From:</strong> <span class="price">$75</span>
+          </div>
+        </aside>
+      </section>
+
+      <section id="services">
+        <h2 style="margin:12px 0">Services</h2>
+        <div class="cards">
+          <div class="card">
+            <h3>Front‑End Development</h3>
+            <p>HTML, CSS, JavaScript, React — modern, responsive interfaces.</p>
+          </div>
+          <div class="card">
+            <h3>WordPress Development</h3>
+            <p>Elementor, theme customization, WooCommerce setup.</p>
+          </div>
+          <div class="card">
+            <h3>Performance & SEO</h3>
+            <p>Speed optimizations and on‑page SEO best practices.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio">
+        <h2 style="margin:12px 0">Portfolio</h2>
+        <div class="portfolio-grid">
+          <div class="thumb">Project 1</div>
+          <div class="thumb">Project 2</div>
+          <div class="thumb">Project 3</div>
+          <div class="thumb">Project 4</div>
+        </div>
+      </section>
+
+      <section id="store" style="margin-top:24px">
+        <h2>E‑Commerce</h2>
+        <div class="store">
+          <p>Simple demo store. Click <em>Add to cart</em> to try the cart behavior.</p>
+          <div class="products" id="products"></div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:24px">
+        <h2>Contact</h2>
+        <p>Ready to start? Email me at <a href="mailto:khalidusman7050@gmail.com">khalidusman7050@gmail.com</a> or use the form below.</p>
+        <form id="contactForm" onsubmit="event.preventDefault();alert('Thanks! I will reply at khalidusman7050@gmail.com')" style="margin-top:12px;display:grid;gap:8px;max-width:480px">
+          <input placeholder="Your name" required style="padding:10px;border-radius:8px;border:1px solid #ddd" />
+          <input placeholder="Your email" type="email" required style="padding:10px;border-radius:8px;border:1px solid #ddd" />
+          <textarea placeholder="Message" rows="4" style="padding:10px;border-radius:8px;border:1px solid #ddd"></textarea>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div>&copy; KU</div>
+      <div>Contact: <a href="mailto:khalidusman7050@gmail.com">khalidusman7050@gmail.com</a></div>
+    </footer>
+  </div>
+
+  <div class="cart-floating" id="cartBtn">Cart (<span id="cartCount">0</span>)</div>
+  <div class="modal" id="cartModal" aria-hidden="true">
+    <div class="panel">
+      <h3>Your Cart</h3>
+      <div id="cartItems"></div>
+      <div style="margin-top:12px;display:flex;gap:8px;justify-content:flex-end">
+        <button class="btn secondary" id="closeCart">Close</button>
+        <button class="btn" id="checkout">Checkout</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PRODUCTS = [
+      {id:1,title:'UI Design Template',price:19,desc:'Editable Figma + HTML template'},
+      {id:2,title:'Portfolio Website',price:75,desc:'Custom front‑end portfolio site'},
+      {id:3,title:'WordPress Setup',price:120,desc:'Theme + Elementor + WooCommerce setup'},
+      {id:4,title:'Small Online Store',price:250,desc:'Complete e‑commerce site with payment setup'}
+    ];
+    const productsEl = document.getElementById('products');
+    PRODUCTS.forEach(p=>{
+      const el = document.createElement('div');
+      el.className='product';
+      el.innerHTML = `<div style="height:120px;border-radius:8px;background:#fafafa;display:flex;align-items:center;justify-content:center">${p.title}</div><h4>${p.title}</h4><div>${p.desc}</div><div style="margin-top:8px;display:flex;justify-content:space-between;align-items:center"><div class="price">$${p.price}</div><button class="btn" onclick="addToCart(${p.id})">Add to cart</button></div>`;
+      productsEl.appendChild(el);
+    });
+
+    const cart = {};
+    const cartCountEl = document.getElementById('cartCount');
+    const cartBtn = document.getElementById('cartBtn');
+    const cartModal = document.getElementById('cartModal');
+    const cartItemsEl = document.getElementById('cartItems');
+
+    function addToCart(id){cart[id]=(cart[id]||0)+1;updateCartUI();}
+    function updateCartUI(){
+      const totalCount = Object.values(cart).reduce((s,n)=>s+n,0);
+      cartCountEl.textContent = totalCount;
+      cartItemsEl.innerHTML='';
+      if(totalCount===0){cartItemsEl.innerHTML='<p>Cart is empty.</p>';return;}
+      const ul=document.createElement('div');
+      let totalPrice=0;
+      Object.keys(cart).forEach(id=>{
+        const p=PRODUCTS.find(x=>x.id==id);
+        const qty=cart[id];
+        totalPrice+=p.price*qty;
+        const row=document.createElement('div');
+        row.style.display='flex';row.style.justifyContent='space-between';row.style.padding='8px 0';
+        row.innerHTML=`<div>${p.title} x ${qty}</div><div>$${p.price*qty}</div>`;
+        ul.appendChild(row);
+      });
+      const totalRow=document.createElement('div');
+      totalRow.style.borderTop='1px solid #eee';totalRow.style.paddingTop='10px';totalRow.style.marginTop='8px';
+      totalRow.innerHTML=`<strong>Total: $${totalPrice}</strong>`;
+      cartItemsEl.appendChild(ul);cartItemsEl.appendChild(totalRow);
+    }
+
+    cartBtn.addEventListener('click',()=>{cartModal.style.display='flex';cartModal.setAttribute('aria-hidden','false');});
+    document.getElementById('closeCart').addEventListener('click',()=>{cartModal.style.display='none';cartModal.setAttribute('aria-hidden','true');});
+    document.getElementById('checkout').addEventListener('click',()=>{alert('Checkout is a demo — contact via email: khalidusman7050@gmail.com');});
+
+    updateCartUI();
+  </script>
+</body>
+</html>
